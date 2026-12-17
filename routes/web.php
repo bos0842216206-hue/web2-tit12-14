@@ -15,11 +15,11 @@ Route::post('/products', [ProductController::class, 'store'])
 ->name('products.store');
 
 // สั่งเปิดหน้าฟอร์มแก้ไข
-Route::get ('/products/{products}/edit', [ProductController::class,'edit'])
+Route::get('/products/{products}/edit', [ProductController::class,'edit'])
 ->name('products.edit');
 
 // สั่งให้นำข้อมูลไปแก้ไขในฐานข้อมูล
-Route::put('/products/{products}/update',[ProductController::class, 'update'])
+Route::put ('/products/{products}/update',[ProductController::class, 'update'])
 ->name('products.update');
 
 //สั่งให้ลบข้อมูล
