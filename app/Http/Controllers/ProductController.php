@@ -39,7 +39,7 @@ class ProductController extends Controller
     public function update(Request $request, Product $products) {
     $products->update([
         'name' => $request->name,
-        'price' -> $request->price,
+        'price' => $request->price,
         'desc' => $request->desc,
         'image' => $request->image,
     ]);
@@ -50,7 +50,7 @@ class ProductController extends Controller
     public function delete(Product $products){
         $products->delete();
 
-     return redirect()->round('products.index');
+     return redirect()->route('products.index');
 
     }
 
